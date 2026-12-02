@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4afc7d26-4c63-4e05-a31a-47cfbec5d276" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/BasicMod.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/actions/CardSelectAction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/actions/DrawTaggedCardsAction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/actions/EvokeDamageMultiplyAction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/actions/IncreaseOrbDamageAction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/actions/RepeatOrbEvokeAction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/actions/ShankAction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/AllIn.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/AnteUp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/BackupMag.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/BaseCard.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/BladeBarrage.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Blank.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/BlastBurn.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/BouncingBullet.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/BreakFree.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Bullseye.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/ChamberSpin.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Chug.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Collateral.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/CoverUp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/CurtainFall.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/DeadorAlive.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Deadweight.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Defend.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Desperado.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Disarm.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/ExtraShot.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/FastHand.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Fester.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/FirstMove.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/FootAhead.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/FrontierJustice.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/FrostFlash.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Gamble.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/HawkEye.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/HogWild.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/HotPotato.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Intimidate.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/ItsHighNoon.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/JudgementDay.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/JunkDrawer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/KneeShot.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/LetEmFly.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/LootThatBody.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Lumina.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/MagDump.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/MegaSlash.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/MoreOptions.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Mulligan.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/MustacheSnacks.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/OlReliable.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/OpenFire.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Overheat.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/PhotonBlaster.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/PotofGreed.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/PowerPlay.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Prefire.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/QuickSnap.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/QuickStrike.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/RallyUp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/RampUp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Rebuttal.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/ReflexFire.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Refresh.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Reload.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/RigtheDeck.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Scrounge.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Shank.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Slash.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/SliceandDice.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/SlowRoller.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Smokescreen.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/SpareShot.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Standoff.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Strays.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Strike.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/TakeCover.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/TheBigOne.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/ThisllDo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/TopOff.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/Volley.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/WeakSpot.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/cards/WildWest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/character/.idea/indexLayout.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/character/.idea/projectSettingsUpdater.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/character/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/character/MyCharacter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/orbs/BBurn.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/orbs/BasicB.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/orbs/BigOne.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/orbs/BlankB.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/orbs/FFlash.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/orbs/ManualPassive.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/orbs/PierceB.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/orbs/StunB.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/patches/OrbChannelPatch.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/potions/BasePotion.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/powers/BasePower.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/powers/ChannelAmplifyPower.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/powers/GoldPower.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/powers/HogWildPower.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/powers/LoadStartPower.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/powers/LoseFocusPower.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/powers/PiercePower.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/powers/PowerPlayPower.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/powers/PrefirePower.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/powers/RebuttalPower.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/powers/RefreshPower.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/powers/SliceandDicePower.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/relics/BaseRelic.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/util/BladeTracker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/util/CardStats.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/util/GeneralUtils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/util/HogWildTracker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/util/KeywordInfo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/util/LoadTracker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/util/MyTags.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/util/Sounds.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/util/TextureLoader.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/racoonslingermod/util/TriFunction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/ModTheSpire.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/audio/ding.wav" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/audio/test.wav" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/badge.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/cards/attack/default.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/cards/attack/default_p.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/cards/power/default.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/cards/power/default_p.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/cards/skill/default.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/cards/skill/default_p.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/animation/default.scml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/animation/object1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/animation/object2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/animation/object3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/cardback/bg_attack.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/cardback/bg_attack_p.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/cardback/bg_power.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/cardback/bg_power_p.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/cardback/bg_skill.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/cardback/bg_skill_p.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/cardback/energy_orb.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/cardback/energy_orb_p.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/cardback/small_orb.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/corpse.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/energyorb/cover.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/energyorb/layer1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/energyorb/layer1d.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/energyorb/layer2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/energyorb/layer2d.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/energyorb/layer3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/energyorb/layer3d.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/energyorb/layer4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/energyorb/layer4d.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/energyorb/layer5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/energyorb/layer5d.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/energyorb/vfx.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/select/button.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/select/portrait.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/shoulder.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/character/shoulder2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/missing.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/powers/example.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/powers/focus_down.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/powers/large/example.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/powers/large/focus_down_large.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/relics/example.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/images/relics/large/example.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/localization/eng/CardStrings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/localization/eng/CharacterStrings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/localization/eng/EventStrings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/localization/eng/Keywords.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/localization/eng/OrbStrings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/localization/eng/PotionStrings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/localization/eng/PowerStrings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/localization/eng/RelicStrings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/racoonslingermod/localization/eng/UIStrings.json" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Tobagenan&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Tobagenan/Mod-The-Spire.git&quot;,
+    &quot;accountId&quot;: &quot;2b41a0c4-d536-43b2-ae25-32902b811842&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3MtWEbDmKydoAZ6g8WMec1Dfgm4" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.import&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.33813.99" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4afc7d26-4c63-4e05-a31a-47cfbec5d276" name="Changes" comment="" />
+      <created>1796170233985</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796170233985</updated>
+    </task>
+    <servers />
+  </component>
+</project>
