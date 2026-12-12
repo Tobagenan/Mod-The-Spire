@@ -20,7 +20,9 @@ import com.megacrit.cardcrawl.helpers.FontHelper;
 import com.megacrit.cardcrawl.helpers.ScreenShake;
 import com.megacrit.cardcrawl.relics.BurningBlood;
 import com.megacrit.cardcrawl.screens.CharSelectInfo;
+import com.megacrit.cardcrawl.unlock.UnlockTracker;
 import thescourgebanemod.cards.*;
+import thescourgebanemod.relics.AmmoSupply;
 
 import java.util.ArrayList;
 
@@ -157,8 +159,8 @@ public class MyCharacter extends CustomPlayer {
     public ArrayList<String> getStartingRelics() {
         ArrayList<String> retVal = new ArrayList<>();
         //IDs of starting relics. You can have multiple, but one is recommended.
-        retVal.add(BurningBlood.ID);
-
+        retVal.add(AmmoSupply.ID);
+        UnlockTracker.markRelicAsSeen(AmmoSupply.ID);
         return retVal;
     }
 

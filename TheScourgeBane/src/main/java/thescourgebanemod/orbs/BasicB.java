@@ -19,7 +19,7 @@ public class BasicB extends CustomOrb implements ManualPassive {
 
     public BasicB() {
         super(ID, "Basic B",
-                3, 3,
+                3, 5,
                 "No passive effect",
                 "Deals damage when evoked"
         );

@@ -5,5 +5,60 @@
     "DESCRIPTIONS": [
       "Gain [E] at the start of your turn. [E] is an energy icon."
     ]
+  },
+  "${modID}:AmmoSupply": {
+  "NAME": "Ammo Supply",
+  "FLAVOR": "Loads Bullets at the start of combat and one every turn after.",
+  "DESCRIPTIONS": [
+    "Load ",
+    " Bullets at the start of combat. NL Load ",
+    " Basic Bullet at the start of each turn."
+    ]
+  },
+  "${modID}:BladeManual": {
+    "NAME": "Blade Manual",
+    "DESCRIPTIONS": [
+      "Blade cards deal,",
+      " additional damage."
+    ]
+  },
+  "${modID}:HollowedCrown": {
+    "NAME": "Hollowed Crown",
+    "DESCRIPTIONS": [
+      "Gain #b1 Strength whenever a card is Exhausted. Lose the Strength gained this way at the end of your turn."
+    ]
+  },
+  "${modID}:ScopeLens": {
+    "NAME": "Scope Lens",
+    "DESCRIPTIONS": [
+      "Start each combat with #b1 Focus."
+    ]
+  },
+  "${modID}:EnhancedAmmo": {
+    "NAME": "Enhanced Ammo",
+    "DESCRIPTIONS": [
+      "Load ",
+      " Bullets at the start of combat. NL Load ",
+      " Pierce Bullet at the start of each turn."
+    ]
+  },
+  "${modID}:HeavyPayload": {
+    "NAME": "Heavy Payload",
+    "DESCRIPTIONS": [
+      "At the start of combat, Channel 1 #yBigOne."
+    ]
+  },
+  "${modID}:NotchedBarrel": {
+    "NAME": "Notched Barrel",
+    "DESCRIPTIONS": [
+      "Whenever you Evoke an Orb, it deals ",
+      " additional damage."
+    ]
+  },
+  "${modID}:GrowingMag": {
+    "NAME": "Growing Mag",
+    "DESCRIPTIONS": [
+      "Every 2 turns, gain 1 Orb slot."
+    ]
   }
 }

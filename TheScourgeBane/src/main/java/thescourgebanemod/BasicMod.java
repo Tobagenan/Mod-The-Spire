@@ -3,8 +3,10 @@ package thescourgebanemod;
 import basemod.AutoAdd;
 import basemod.BaseMod;
 import basemod.interfaces.*;
+import com.megacrit.cardcrawl.unlock.UnlockTracker;
 import thescourgebanemod.cards.BaseCard;
 import thescourgebanemod.character.MyCharacter;
+import thescourgebanemod.relics.BaseRelic;
 import thescourgebanemod.util.*;
 import com.badlogic.gdx.Files;
 import com.badlogic.gdx.Gdx;
@@ -34,6 +36,7 @@ public class BasicMod implements
         EditCharactersSubscriber,
         EditStringsSubscriber,
         EditKeywordsSubscriber,
+        EditRelicsSubscriber,
         AddAudioSubscriber,
         PostInitializeSubscriber {
     public static ModInfo info;
@@ -290,6 +293,18 @@ public class BasicMod implements
                 .setDefaultSeen(true) //And marks them as seen in the compendium
                 .cards(); //Adds the cards
     }
-
+    @Override
+    public void receiveEditRelics() {
+        new AutoAdd(modID)
+                .packageFilter(BaseRelic.class)
+                .any(BaseRelic.class, (info, relic) -> {
+                    if (relic.pool != null)
+                        BaseMod.addRelicToCustomPool(relic, relic.pool);
+                    else
+                        BaseMod.addRelic(relic, relic.relicType);
+                    if (info.seen)
+                        UnlockTracker.markRelicAsSeen(relic.relicId);
+                });
+    }
 
 }
