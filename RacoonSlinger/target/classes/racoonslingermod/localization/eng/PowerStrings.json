@@ -1,0 +1,23 @@
+{
+  "racoonslinger:PowerID": {
+    "NAME": "Ultimate Power",
+    "DESCRIPTIONS": [
+      "You are Very Cool and Strong."
+    ]
+  },
+  "racoonslinger:LoseFocusPower": {
+    "NAME": "Focus Down",
+    "DESCRIPTIONS": [
+      "At the end of this turn, lose ",
+      " Focus."
+    ]
+  },
+  "racoonslinger:ChannelAmplifyPower": {
+    "NAME": "Channel Amplify",
+    "DESCRIPTIONS": [
+      "The next time you channel an Orb this turn, channel it 1 additional time.",
+      "The next time you channel an Orb this turn, channel it ",
+      " additional times."
+    ]
+  }
+}

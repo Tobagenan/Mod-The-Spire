@@ -1,0 +1,301 @@
+{
+  "racoonslinger:ExampleCard": {
+    "NAME": "Name",
+    "DESCRIPTION": "Description. NL Second line.",
+    "UPGRADE_DESCRIPTION": "This will automatically be used if the card is upgraded. Remove it if unneeded.",
+    "EXTENDED_DESCRIPTION": [
+      "You can put more text in here.",
+      "If you need to use it for stuff.",
+      "Blizzard is a good example for this."
+    ]
+  },
+  "racoonslinger:Strike": {
+    "NAME": "Strike",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+  "racoonslinger:Defend": {
+    "NAME": "Defend",
+    "DESCRIPTION": "Gain !B! block."
+  },
+  "racoonslinger:FastHand": {
+    "NAME": "Fast Hand",
+    "DESCRIPTION": "Shoot the next bullet twice."
+  },
+  "racoonslinger:Reload": {
+    "NAME": "Reload",
+    "DESCRIPTION": "Load 2 bullets."
+  },
+  "racoonslinger:OpenFire": {
+    "NAME": "Open Fire",
+    "DESCRIPTION": "Shoot the next 2 bullets.",
+    "UPGRADE_DESCRIPTION": "Shoot the next 3 bullets."
+  },
+  "racoonslinger:WeakSpot": {
+    "NAME": "Weak Spot",
+    "DESCRIPTION": "Deal !D! damage. NL Apply !M! vulnerable."
+  },
+  "racoonslinger:Collateral": {
+    "NAME": "Collateral",
+    "DESCRIPTION": "Deal !D! damage to all enemies. NL Draw !M! Card."
+  },
+  "racoonslinger:Slash": {
+    "NAME": "Slash",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+  "racoonslinger:Shank": {
+    "NAME": "Shank",
+    "DESCRIPTION": "Deal !D! damage. NL Increase the damage of ALL Shank cards by !M! this combat."
+  },
+  "racoonslinger:Overheat": {
+    "NAME": "Overheat",
+    "DESCRIPTION": "Gain !M! energy. NL Add a Burn into your discard pile."
+  },
+  "racoonslinger:Chug": {
+    "NAME": "Chug",
+    "DESCRIPTION": "Lose !M! Focus. NL Gain !M! Strength."
+  },
+  "racoonslinger:RigtheDeck": {
+    "NAME": "Rig the Deck",
+    "DESCRIPTION": "Place a card from your discard pile on top of your draw pile.",
+    "UPGRADE_DESCRIPTION": "Place a card from your discard pile in your hand."
+  },
+  "racoonslinger:FrontierJustice": {
+    "NAME": "Frontier Justice",
+    "DESCRIPTION": "Deal !D! damage. NL If this kills an enemy gain [E] [E] [E]."
+  },
+  "racoonslinger:QuickStrike": {
+    "NAME": "Quick Strike",
+    "DESCRIPTION": "Deal !D! damage. NL Apply !M! Frail."
+  },
+  "racoonslinger:Desperado": {
+    "NAME": "Desperado",
+    "DESCRIPTION": "Deal !D! damage. NL Add a copy of this card into your discard pile.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. NL Add a copy of this card into your discard pile. NL Retain."
+  },
+  "racoonslinger:Bullseye": {
+    "NAME": "Bullseye",
+    "DESCRIPTION": "Deal !D! damage. NL Apply !M! Lock-On."
+  },
+  "racoonslinger:CoverUp": {
+    "NAME": "Cover Up",
+    "DESCRIPTION": "If you have no Block, gain !B! Block."
+  },
+  "racoonslinger:FirstMove": {
+    "NAME": "First Move",
+    "DESCRIPTION": "Innate. NL Gain !M! Focus. NL At the end of this turn, lose !M! Focus."
+  },
+  "racoonslinger:Standoff": {
+    "NAME": "Standoff",
+    "DESCRIPTION": "Gain !B! Block X times."
+  },
+  "racoonslinger:Gamble": {
+    "NAME": "Gamble",
+    "DESCRIPTION": "Draw !M! cards."
+  },
+  "racoonslinger:Intimidate": {
+    "NAME": "Intimidate",
+    "DESCRIPTION": "Apply !M! Weak to ALL enemies. NL Exhaust."
+  },
+  "racoonslinger:TopOff": {
+    "NAME": "Top Off",
+    "DESCRIPTION": "Gain [E] [E]. NL Exhaust.",
+    "UPGRADE_DESCRIPTION":"Gain [E] [E] [E]. NL Exhaust."
+  },
+  "racoonslinger:ReflexFire": {
+    "NAME": "Reflex Fire",
+    "DESCRIPTION": "Gain !B! Block. NL Whenever you are attacked this turn, deal !M! damage back."
+  },
+  "racoonslinger:Deadweight": {
+    "NAME": "Deadweight",
+    "DESCRIPTION": "Gain !B! Block. NL If this card is Exhausted. NL Gain [E] [E].",
+    "UPGRADE_DESCRIPTION":"Gain !B! Block. NL If this card is Exhausted. NL Gain [E] [E] [E]."
+  },
+  "racoonslinger:ItsHighNoon": {
+    "NAME": "It's High Noon",
+    "DESCRIPTION": "Load !M! shot for each enemy in combat. NL Exhaust.",
+    "UPGRADE_DESCRIPTION":"Innate. NL Load !M! shot for each enemy in combat. NL Exhaust."
+  },
+  "racoonslinger:Rebuttal": {
+    "NAME": "Rebuttal",
+    "DESCRIPTION": "Whenever you receive unblocked attack damage, Load !M! Bullet."
+  },
+  "racoonslinger:BackupMag": {
+    "NAME": "Backup Mag",
+    "DESCRIPTION": "Gain !M! Orb slots."
+  },
+  "racoonslinger:HawkEye": {
+    "NAME": "Hawk Eye",
+    "DESCRIPTION": "Gain !M! Focus."
+  },
+  "racoonslinger:MustacheSnacks": {
+    "NAME": "Mustache Snacks",
+    "DESCRIPTION": "Deal !D! damage. Next turn, gain [E].",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. Next turn, gain [E] [E]."
+  },
+  "racoonslinger:Scrounge": {
+    "NAME": "Scrounge",
+    "DESCRIPTION": "Deal !D! damage. NL Draw !M! cards. NL Discard all cards drawn this way that do not cost 0."
+  },
+  "racoonslinger:AnteUp": {
+    "NAME": "Ante Up",
+    "DESCRIPTION": "Deal !D! damage. NL Put the next card you play this turn on top of your draw pile."
+  },
+  "racoonslinger:Strays": {
+    "NAME": "Strays",
+    "DESCRIPTION": "Deal !D! damage to a random enemy twice."
+  },
+  "racoonslinger:QuickSnap": {
+    "NAME": "Quick Snap",
+    "DESCRIPTION": "Deal !D! damage, load !M! defensive bullet."
+  },
+  "racoonslinger:KneeShot": {
+    "NAME": "Knee Shot",
+    "DESCRIPTION": "Deal !D! damage. NL Apply !M! Vulnerable."
+  },
+  "racoonslinger:Disarm": {
+    "NAME": "Disarm",
+    "DESCRIPTION": "Deal !D! damage. NL If the enemy intends to attack, apply !M! Weak."
+  },
+  "racoonslinger:HotPotato": {
+    "NAME": "Hot Potato",
+    "DESCRIPTION": "Deal !D! damage. NL Draw !M! card. NL Discard !M! card."
+  },
+  "racoonslinger:TakeCover": {
+    "NAME": "Take Cover",
+    "DESCRIPTION": "Gain Block equal to !M! times the number of Bullets Loaded this combat.",
+    "UPGRADE_DESCRIPTION": "",
+    "EXTENDED_DESCRIPTION": [
+      " NL (Gain !B! Block.)",
+      ""
+    ]
+  },
+  "racoonslinger:Mulligan": {
+    "NAME": "Mulligan",
+    "DESCRIPTION": "Exhaust any number of cards, then draw that many. NL Exhaust."
+  },
+  "racoonslinger:PowerPlay": {
+    "NAME": "Power Play",
+    "DESCRIPTION": "Whenever you play a Power card, Load !M! Bullet.",
+    "UPGRADE_DESCRIPTION": "Innate. NL Whenever you play a Power card, Load !M! Bullet."
+  },
+  "racoonslinger:Prefire": {
+    "NAME": "Prefire",
+    "DESCRIPTION": "At the start of your turn, trigger the passive ability of your next Bullet."
+  },
+  "racoonslinger:PhotonBlaster": {
+    "NAME": "Photon Blaster",
+    "DESCRIPTION": "Deal !D! damage. NL Load !M! Photon Bullet. NL Exhaust.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. NL Load !M! Photon Bullets. NL Exhaust."
+  },
+  "racoonslinger:OlReliable": {
+    "NAME": "Ol' Reliable",
+    "DESCRIPTION": "Fire your next Bullet X times.",
+    "UPGRADE_DESCRIPTION": "Fire your next Bullet X+1 times."
+  },
+  "racoonslinger:ExtraShot": {
+    "NAME": "Extra Shot",
+    "DESCRIPTION": "This turn, your next Bullet Loaded is Loaded twice.",
+    "UPGRADE_DESCRIPTION": "This turn, your next !M! Bullets Loaded are Loaded twice."
+  },
+  "racoonslinger:JunkDrawer": {
+    "NAME": "Junk Drawer",
+    "DESCRIPTION": "Channel !M! [B] Bullet. NL Channel !M! [R] Bullet. NL Channel !M! [G] Bullet. NL Exhaust",
+    "UPGRADE_DESCRIPTION": "Channel !M! [B] Bullet. NL Channel !M! [R] Bullet. NL Channel !M! [G] Bullet."
+  },
+  "racoonslinger:Volley": {
+    "NAME": "Volley",
+    "DESCRIPTION": "Bullets hit all enemies, load !M! Bullets."
+  },
+  "racoonslinger:MoreOptions": {
+    "NAME": "More Options",
+    "DESCRIPTION": "At the start of your turn, draw !M! additional card.",
+    "UPGRADE_DESCRIPTION": "Innate. NL At the start of your turn, draw !M! additional card."
+  },
+  "racoonslinger:ChamberSpin": {
+    "NAME": "Chamber Spin",
+    "DESCRIPTION": "Deal !D! damage. NL Draw !M! card for each unique Bullet you have."
+  },
+  "racoonslinger:LetEmFly": {
+    "NAME": "Let Em Fly",
+    "DESCRIPTION": "Fire all Bullets. NL Load 1 Bullet for each fired. NL Exhaust.",
+    "UPGRADE_DESCRIPTION": "Fire all Bullets. NL Reload each Bullet. NL Exhaust."
+  },
+  "racoonslinger:MagDump": {
+    "NAME": "Mag Dump",
+    "DESCRIPTION": "Deal !D! damage to all enemies. NL Lose all Bullets."
+  },
+  "racoonslinger:SliceandDice": {
+    "NAME": "Slice and Dice",
+    "DESCRIPTION": "Gain 1 [E] for every Blade type move used."
+  },
+  "racoonslinger:PotofGreed": {
+    "NAME": "Pot of Greed",
+    "DESCRIPTION": "Draw !M! Load cards from the deck."
+  },
+  "racoonslinger:JudgementDay": {
+    "NAME": "Judgement Day",
+    "DESCRIPTION": "Ethereal. NL Shoot the next Bullet for Double Effect.",
+    "UPGRADE_DESCRIPTION": "Ethereal. NL Shoot the next Bullet for Triple Effect."
+  },
+  "racoonslinger:Lumina": {
+    "NAME": "Lumina",
+    "DESCRIPTION": "At the end of combat, NL heal !M! HP"
+  },
+  "racoonslinger:SlowRoller": {
+    "NAME": "Slow Roller",
+    "DESCRIPTION": "Load a scaling bullet",
+    "UPGRADE_DESCRIPTION": "Load a scaling bullet. NL Trigger all scaling bullets"
+  },
+  "racoonslinger:TheBigOne": {
+    "NAME": "The Big One",
+    "DESCRIPTION": "Loads a big Bullet, NL Increase its damage permanently by !M!, NL Exhaust"
+  },
+  "racoonslinger:BlastBurn": {
+    "NAME": "Blast Burn",
+    "DESCRIPTION": "Loads a fire Bullet, NL Deals !D! and applies !M! poison when evoked"
+  },
+  "racoonslinger:FrostFlash": {
+    "NAME": "Frost Flash",
+    "DESCRIPTION": "Loads a icy Bullet, NL Deals !D! and applies -!M! strength when evoked"
+  },
+  "racoonslinger:ThisllDo": {
+    "NAME": "This'll Do",
+    "DESCRIPTION": "Loads a random bullet",
+    "UPGRADE_DESCRIPTION": "Loads !M! random bullets"
+  },
+  "racoonslinger:Blank": {
+    "NAME": "Blank",
+    "DESCRIPTION": "Loads a Blank Bullet"
+  },
+  "racoonslinger:Smokescreen": {
+    "NAME": "Smokescreen",
+    "DESCRIPTION": "Loads a Stun Bullet"
+  },
+  "racoonslinger:BladeBarrage": {
+    "NAME": "Blade Barrage",
+    "DESCRIPTION": "Deals !D! for each Blade card used this combat"
+  },
+  "racoonslinger:RampUp": {
+    "NAME": "Ramp Up",
+    "DESCRIPTION": "Gain Strength equal to the number of Blade cards used this combat"
+  },
+  "racoonslinger:MegaSlash": {
+    "NAME": "Mega Slash",
+    "DESCRIPTION": "Deals !D! damage. NL Add a 0 [E] copy of this card into your Discard"
+  },
+  "racoonslinger:FootAhead": {
+    "NAME": "Foot Ahead",
+    "DESCRIPTION": "At the start of your turn load a piercing bullet",
+    "UPGRADE_DESCRIPTION": "At the start of your turn load a piercing bullet. NL Loads a piercing bullet."
+  },
+  "racoonslinger:RallyUp": {
+    "NAME": "Rally Up",
+    "DESCRIPTION": "Load a bullet for every bullet loaded. NL Ethereal",
+    "UPGRADE_DESCRIPTION": "Load a bullet for every bullet loaded."
+  },
+  "racoonslinger:LootThatBody": {
+    "NAME": "Loot That Body",
+    "DESCRIPTION": "At the end of combat, gain !M! Gold."
+  }
+
+}
